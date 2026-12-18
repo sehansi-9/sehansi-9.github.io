@@ -827,7 +827,14 @@ const WATCHED = {
       type: "TV Series",
       title: "Silicon Valley",
       category: "Tech / Comedy"
-    }
+    },
+    {
+      img: "https://m.media-amazon.com/images/M/MV5BYjkzZDRiNjgtNDIyNy00NTIxLWE2NTMtMTU4YmU4Mzk1OGU3XkEyXkFqcGc@._V1_.jpg",
+      year: "2022",
+      type: "Chinese Drama",
+      title: "Lighter & Princess",
+      category: "Tech / Romance"
+    },
   ],
   science: [
     {
@@ -925,13 +932,6 @@ const WATCHED = {
       type: "Anime Film",
       title: "Suzume",
       category: "Adventure"
-    },
-    {
-      img: "https://m.media-amazon.com/images/M/MV5BYjkzZDRiNjgtNDIyNy00NTIxLWE2NTMtMTU4YmU4Mzk1OGU3XkEyXkFqcGc@._V1_.jpg",
-      year: "2022",
-      type: "Chinese Drama",
-      title: "Lighter & Princess",
-      category: "Romance"
     },
 
   ],
